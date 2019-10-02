@@ -1,15 +1,15 @@
 [Arquivo](https://github.com/Robo4al/robot/blob/master/step.py)
 
-a) phase IN4
-b) phase IN4 and IN3
-c) phase IN3	
-d) phase IN3 and IN2
-e) phase IN2
-f) phase IN2 and IN1
-g) phase IN1
-h) phase IN1 and IN4
+1. phase IN4
+2. phase IN4 and IN3
+3. phase IN3	
+4. phase IN3 and IN2
+5. phase IN2
+6. phase IN2 and IN1
+7. phase IN1
+8. phase IN1 and IN4
 
-``python
+```python  
 class StepMotor:
 	
 	def __init__(self, PIN1=18, PIN2=19, PIN3=22, PIN4=23):
@@ -20,14 +20,14 @@ class StepMotor:
 	
 	def step(self, left, sleepMs=5, stepCount=1):
 		pass
-``
+```
 
 ## Utilização
 
-``python
-stepMotor = StepMotor()
-stepMotor.step(False)
-stepMotor.step(False, 10)
-stepMotor.step(True, 10, 100)
-stepMotor.step(False, stepCount=100)
-``
+```python  
+stepMotor = StepMotor()  
+stepMotor.step(False)  
+stepMotor.step(False, 10)  
+stepMotor.step(True, 10, 100)  
+stepMotor.step(False, stepCount=100)  
+```
