@@ -1,3 +1,10 @@
+Por padrão os pinos da placa serão:
+
+* PIN1 = 18
+* PIN2 = 19
+* PIN3 = 22
+* PIN4 = 23
+
 [Arquivo](https://github.com/Robo4al/robot/blob/master/step.py)
 
 1. phase IN4
@@ -8,6 +15,8 @@
 6. phase IN2 and IN1
 7. phase IN1
 8. phase IN1 and IN4
+
+## Classe
 
 ```python  
 class StepMotor:
